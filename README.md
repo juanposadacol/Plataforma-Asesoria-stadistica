@@ -84,6 +84,22 @@ Casi todo el contenido variable está en arreglos al inicio de cada bloque de `a
 | Cifras del hero            | atributos `data-target` en `index.html`       |
 | Colores y tipografía       | variables `:root` en `assets/css/styles.css`  |
 
+## Al editar el CSS o el JS: sube el `?v=`
+
+`index.html` enlaza las hojas así:
+
+```html
+<link rel="stylesheet" href="/assets/css/styles.css?v=2">
+<script src="/assets/js/main.js?v=2" defer></script>
+```
+
+Cada vez que edites `styles.css` o `main.js`, **sube ese número** (`?v=3`, `?v=4`…).
+Como los archivos conservan el nombre, sin ese cambio algunos navegadores pueden
+seguir usando la copia que ya tenían guardada y no verías la actualización.
+
+Las imágenes de `assets/img/` sí llevan caché larga: si necesitas cambiar una,
+súbela con otro nombre de archivo.
+
 ## Desarrollo local
 
 No necesita instalación. Cualquier servidor estático sirve:

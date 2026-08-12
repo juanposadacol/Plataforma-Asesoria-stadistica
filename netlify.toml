@@ -10,13 +10,33 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "geolocation=(), microphone=(), camera=()"
 
+# Las imágenes son estables: si alguna cambia, se sube con otro nombre.
 [[headers]]
-  for = "/assets/*"
+  for = "/assets/img/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+# El CSS y el JS conservan su nombre entre versiones, así que NO pueden ser
+# immutable: el navegador se quedaría con la copia vieja durante un año sin
+# volver a preguntar. Revalidan contra el ETag en cada carga (respuesta 304,
+# sin descarga, si no cambiaron).
+[[headers]]
+  for = "/assets/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/assets/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
 [[headers]]
   for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/404.html"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
 
