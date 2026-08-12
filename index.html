@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Asesoría y Análisis Estadístico | SPSS, R, Python, Stata, Excel — Tesis y Artículos</title>
+<meta name="description" content="Asesoría estadística profesional: análisis de datos, tesis, artículos científicos y clases en SPSS, R, R Studio, Python, Stata, Epi Info, JASP, Jamovi, Minitab y Excel. Colombia, México, Chile, Perú, Ecuador, Bolivia, Costa Rica y España.">
+<meta name="keywords" content="asesoría estadística, análisis estadístico, SPSS, R Studio, Python, Stata, tesis, bioestadística, econometría, machine learning, Epi Info, JASP, Jamovi, Minitab">
+<meta name="author" content="Asesoría Estadística">
+<meta name="theme-color" content="#0b1220">
+<link rel="canonical" href="https://trabajosdeestadistica.org/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Asesoría y Análisis Estadístico Profesional">
+<meta property="og:description" content="Análisis de datos, tesis, artículos y clases en SPSS, R, Python, Stata y más. Atención en Latinoamérica y España.">
+<meta property="og:image" content="/assets/img/og-image.jpg">
+<meta property="og:url" content="https://trabajosdeestadistica.org/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/favicon.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/css/styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Asesoría y Análisis Estadístico",
+  "description": "Asesoría estadística, análisis de datos, procesamiento de bases de datos y clases en softwares estadísticos.",
+  "url": "https://trabajosdeestadistica.org/",
+  "image": "https://trabajosdeestadistica.org/assets/img/og-image.jpg",
+  "telephone": "+573058605477",
+  "email": "asesoriaestadisticamed@gmail.com",
+  "priceRange": "$$",
+  "address": { "@type": "PostalAddress", "addressCountry": "CO" },
+  "areaServed": ["Colombia","México","Chile","Perú","Ecuador","Bolivia","Costa Rica","España"],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "20:00" }
+  ],
+  "sameAs": ["https://www.facebook.com/","https://www.instagram.com/"]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#servicios">Saltar al contenido</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="#inicio" aria-label="Inicio">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
+          <rect x="2" y="18" width="5" height="11" rx="1.5" fill="currentColor" opacity=".55"/>
+          <rect x="10" y="12" width="5" height="17" rx="1.5" fill="currentColor" opacity=".8"/>
+          <rect x="18" y="6" width="5" height="23" rx="1.5" fill="currentColor"/>
+          <path d="M3 12 L12 7 L20 9 L29 3" stroke="var(--accent-2)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="29" cy="3" r="2.6" fill="var(--accent-2)"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>Asesoría Estadística</strong>
+        <small>Análisis · Tesis · Clases</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#software">Software</a>
+      <a href="#tecnicas">Técnicas</a>
+      <a href="#asistente">Asistente</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Cambiar tema" title="Cambiar tema">
+        <svg class="ico-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/>
+        </svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5a8.5 8.5 0 1 0 10.8 10.8z"/>
+        </svg>
+      </button>
+
+      <a class="btn btn-wa btn-sm" href="https://wa.me/573058605477?text=Hola%2C%20necesito%20asesor%C3%ADa%20estad%C3%ADstica." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2h.01c5.43 0 9.83-4.4 9.83-9.84C21.88 6.4 17.47 2 12.04 2zm0 17.94h-.01a8.1 8.1 0 0 1-4.14-1.14l-.3-.18-3.07.8.82-3-.2-.31a8.1 8.1 0 0 1-1.24-4.32c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.86 5.8 2.41a8.15 8.15 0 0 1 2.4 5.8c0 4.52-3.68 8.24-8.26 8.24zm4.5-6.14c-.24-.12-1.46-.72-1.68-.8-.23-.09-.39-.13-.56.12s-.64.8-.79.97c-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.99-1.22-.73-.66-1.23-1.46-1.37-1.7-.15-.25-.02-.38.1-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.17 1.71 2.62 4.15 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.15-1.17-.06-.11-.22-.17-.46-.29z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+
+      <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
+
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow reveal">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        Respuesta en minutos por WhatsApp
+      </p>
+
+      <h1 class="reveal">
+        Asesoría y análisis
+        <span class="grad">estadístico profesional</span>
+      </h1>
+
+      <p class="lead reveal">
+        Procesamos y analizamos tus bases de datos, resolvemos la estadística de tu
+        <strong>tesis</strong>, <strong>artículo científico</strong> o proyecto de investigación,
+        y te enseñamos a hacerlo tú mismo en el software que necesites.
+      </p>
+
+      <div class="chip-row reveal" aria-label="Softwares principales">
+        <span class="chip">SPSS</span><span class="chip">R / R Studio</span><span class="chip">Python</span>
+        <span class="chip">Stata</span><span class="chip">Excel</span><span class="chip">Epi Info</span>
+        <span class="chip">JASP</span><span class="chip">Jamovi</span><span class="chip">Minitab</span>
+        <span class="chip">Power BI</span>
+      </div>
+
+      <div class="hero-cta reveal">
+        <a class="btn btn-wa" href="https://wa.me/573058605477?text=Hola%2C%20quiero%20cotizar%20un%20an%C3%A1lisis%20estad%C3%ADstico." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2h.01c5.43 0 9.83-4.4 9.83-9.84C21.88 6.4 17.47 2 12.04 2zm0 17.94h-.01a8.1 8.1 0 0 1-4.14-1.14l-.3-.18-3.07.8.82-3-.2-.31a8.1 8.1 0 0 1-1.24-4.32c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.86 5.8 2.41a8.15 8.15 0 0 1 2.4 5.8c0 4.52-3.68 8.24-8.26 8.24zm4.5-6.14c-.24-.12-1.46-.72-1.68-.8-.23-.09-.39-.13-.56.12s-.64.8-.79.97c-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.99-1.22-.73-.66-1.23-1.46-1.37-1.7-.15-.25-.02-.38.1-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.17 1.71 2.62 4.15 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.15-1.17-.06-.11-.22-.17-.46-.29z"/></svg>
+          Cotizar por WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#asistente">
+          ¿Qué prueba necesito?
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <!-- Ajusta libremente estas cifras en data-target -->
+      <ul class="hero-stats reveal">
+        <li><b class="counter" data-target="10" data-suffix="+">0</b><span>años acompañando investigaciones</span></li>
+        <li><b class="counter" data-count="tech" data-target="80" data-suffix="+">0</b><span>técnicas estadísticas</span></li>
+        <li><b class="counter" data-target="8" data-suffix="">0</b><span>países atendidos</span></li>
+        <li><b class="counter" data-target="15" data-suffix="+">0</b><span>softwares</span></li>
+      </ul>
+    </div>
+
+    <aside class="hero-panel reveal" aria-label="Resumen de servicio">
+      <div class="panel-head">
+        <span class="panel-title">Panel del proyecto</span>
+        <span class="badge-live"><i></i>en línea</span>
+      </div>
+
+      <div class="mini-viz">
+        <div class="mini-viz-head">
+          <span>Distribución normal · prueba de hipótesis</span>
+          <span class="mono" id="pvalLabel">p = 0.032</span>
+        </div>
+        <canvas id="normalCanvas" height="150" aria-label="Curva normal con región de rechazo"></canvas>
+        <input type="range" id="alphaRange" min="1" max="99" value="32" aria-label="Ajustar estadístico de prueba">
+        <div class="mini-viz-foot">
+          <span class="mono">H₀ rechazada</span>
+          <span class="mono">α = 0.05</span>
+        </div>
+      </div>
+
+      <ul class="panel-list">
+        <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Base de datos depurada y codificada</li>
+        <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Tablas y gráficos listos para normas APA</li>
+        <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Interpretación escrita de cada resultado</li>
+        <li><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Sustentación y acompañamiento</li>
+      </ul>
+    </aside>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+</section>
+
+<!-- ================= COBERTURA ================= -->
+<section class="strip">
+  <div class="container strip-inner">
+    <span class="strip-label">Atendemos en</span>
+    <ul class="countries">
+      <li>🇨🇴 Colombia</li><li>🇲🇽 México</li><li>🇨🇱 Chile</li><li>🇵🇪 Perú</li>
+      <li>🇪🇨 Ecuador</li><li>🇧🇴 Bolivia</li><li>🇨🇷 Costa Rica</li><li>🇪🇸 España</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= SERVICIOS ================= -->
+<section id="servicios" class="section">
+  <div class="container">
+    <header class="section-head reveal">
+      <span class="kicker">Servicios</span>
+      <h2>Todo lo que necesita tu investigación, en un solo lugar</h2>
+      <p>Desde la depuración de la base de datos hasta la interpretación final de los resultados y la preparación de tu sustentación.</p>
+    </header>
+
+    <div class="filters reveal" role="tablist" aria-label="Filtrar servicios">
+      <button class="filter is-active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+      <button class="filter" data-filter="analisis" role="tab" aria-selected="false">Análisis</button>
+      <button class="filter" data-filter="academico" role="tab" aria-selected="false">Tesis y artículos</button>
+      <button class="filter" data-filter="clases" role="tab" aria-selected="false">Clases</button>
+      <button class="filter" data-filter="datascience" role="tab" aria-selected="false">Data Science</button>
+    </div>
+
+    <div class="cards" id="servicesGrid">
+
+      <article class="card reveal" data-cat="analisis academico">
+        <div class="card-ico" style="--ico:var(--accent)">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l3.5-4 3 2.5L20 7"/></svg>
+        </div>
+        <h3>Estadística descriptiva e inferencial</h3>
+        <p>Medidas de tendencia central y dispersión, tablas de frecuencia, tablas cruzadas, gráficos, intervalos de confianza y pruebas de hipótesis.</p>
+        <ul class="card-tags"><li>Frecuencias</li><li>ANOVA</li><li>Chi cuadrado</li><li>t Student</li></ul>
+      </article>
+
+      <article class="card reveal" data-cat="analisis academico">
+        <div class="card-ico" style="--ico:var(--accent-2)">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v1a4 4 0 0 1 2 7.4V16a4 4 0 0 1-8 1 4 4 0 0 1-8-1v-1.6A4 4 0 0 1 4 7V6a4 4 0 0 1 8-4z" opacity=".35"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>
+        </div>
+        <h3>Bioestadística y salud</h3>
+        <p>Estudios de cohorte, casos y controles, transversales. Odds Ratio, Riesgo Relativo, sensibilidad y especificidad, supervivencia (Kaplan-Meier).</p>
+        <ul class="card-tags"><li>OR / RR</li><li>Kaplan-Meier</li><li>Epi Info</li></ul>
+      </article>
+
+      <article class="card reveal" data-cat="analisis datascience">
+        <div class="card-ico" style="--ico:var(--accent-3)">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/><path d="M4 11.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
+        </div>
+        <h3>Procesamiento de bases de datos</h3>
+        <p>Depuración, codificación, recodificación, tratamiento de valores perdidos y atípicos, construcción de índices y variables derivadas.</p>
+        <ul class="card-tags"><li>Limpieza</li><li>Codificación</li><li>Imputación</li></ul>
+      </article>
+
+      <article class="card reveal" data-cat="analisis datascience">
+        <div class="card-ico" style="--ico:var(--accent-4)">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><circle cx="7" cy="14" r="1.6"/><circle cx="12" cy="9" r="1.6"/><circle cx="17" cy="12" r="1.6"/><path d="M3 17.5 20 6"/></svg>
+        </div>
+        <h3>Econometría y series de tiempo</h3>
+        <p>Regresión lineal y múltiple, modelos logit y probit, datos de panel, estacionariedad, ARIMA y pronósticos con Stata, R o Gretl.</p>
+        <ul class="card-tags"><li>MCO</li><li>ARIMA</li><li>Panel</li><li>Gretl</li></ul>
+      </article>
+
+      <article class="card reveal" data-cat="datascience">
+        <div class="card-ico" style="--ico:var(--accent-5)">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="4.5" cy="6" r="2"/><circle cx="4.5" cy="18" r="2"/><circle cx="19.5" cy="12" r="2"/><path d="M6.3 7 9.5 10M6.3 17l3.2-3M15 12h2.5"/></svg>
+        </div>
+        <h3>Data Science y Machine Learning</h3>
+        <p>Clustering, árboles de decisión, random forest, SVM, reducción de dimensionalidad y modelos predictivos en Python y R.</p>
+        <ul class="card-tags"><li>Python</li><li>Clustering</li><li>Predicción</li></ul>
+      </article>
+
+      <article class="card reveal" data-cat="academico">
+        <div class="card-ico" style="--ico:var(--accent)">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5z"/><path d="M6 10.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg>
+        </div>
+        <h3>Apoyo en tesis y artículos</h3>
+        <p>Diseño metodológico, cálculo de tamaño de muestra, selección de pruebas, redacción de resultados en normas APA y preparación de la sustentación.</p>
+        <ul class="card-tags"><li>Metodología</li><li>Muestra</li><li>APA</li><li>Sustentación</li></ul>
+      </article>
+
+      <article class="card reveal" data-cat="clases">
+        <div class="card-ico" style="--ico:var(--accent-2)">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 12l2.5-2.5L12 11l4-4"/></svg>
+        </div>
+        <h3>Clases y capacitación</h3>
+        <p>Clases personalizadas, presenciales o virtuales, de estadística, probabilidad y manejo de software. Para estudiantes, docentes y empresas.</p>
+        <ul class="card-tags"><li>Virtual</li><li>Presencial</li><li>Grupos</li></ul>
+      </article>
+
+      <article class="card reveal" data-cat="analisis academico">
+        <div class="card-ico" style="--ico:var(--accent-3)">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4.5 5.5v6c0 4.4 3.1 8.4 7.5 10 4.4-1.6 7.5-5.6 7.5-10v-6L12 2.5z"/><path d="m8.8 11.8 2.3 2.3 4.1-4.4"/></svg>
+        </div>
+        <h3>Validez y confiabilidad de instrumentos</h3>
+        <p>Alfa de Cronbach, omega de McDonald, análisis factorial exploratorio y confirmatorio, KMO y Bartlett, validez de constructo con AMOS.</p>
+        <ul class="card-tags"><li>Cronbach</li><li>AFE / AFC</li><li>AMOS</li></ul>
+      </article>
+
+      <article class="card reveal" data-cat="analisis">
+        <div class="card-ico" style="--ico:var(--accent-4)">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3v6.2L4.7 17.6A2.4 2.4 0 0 0 6.8 21.2h10.4a2.4 2.4 0 0 0 2.1-3.6L14.5 9.2V3"/><path d="M8 3h8M7.2 14.5h9.6"/></svg>
+        </div>
+        <h3>Diseño de experimentos y muestreo</h3>
+        <p>Diseño completamente aleatorio, bloques al azar, factoriales, comparaciones múltiples post hoc y cálculo del tamaño de muestra.</p>
+        <ul class="card-tags"><li>DCA</li><li>Post hoc</li><li>Muestreo</li></ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOFTWARE ================= -->
+<section id="software" class="section section-alt">
+  <div class="container">
+    <header class="section-head reveal">
+      <span class="kicker">Software</span>
+      <h2>Trabajamos en el programa que te exijan</h2>
+      <p>Selecciona un software y mira exactamente qué podemos hacer en él. Entregamos sintaxis, scripts y archivos de salida reproducibles.</p>
+    </header>
+
+    <div class="software-wrap reveal">
+      <div class="software-grid" id="softwareGrid" role="tablist" aria-label="Softwares estadísticos"></div>
+      <div class="software-detail" id="softwareDetail" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TÉCNICAS ================= -->
+<section id="tecnicas" class="section">
+  <div class="container">
+    <header class="section-head reveal">
+      <span class="kicker">Catálogo</span>
+      <h2>Explorador de técnicas estadísticas</h2>
+      <p>Busca la prueba o el análisis que te pidieron. Si aparece aquí, lo realizamos, lo documentamos y te lo explicamos.</p>
+    </header>
+
+    <div class="explorer reveal">
+      <div class="search-bar">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="techSearch" placeholder="Buscar: regresión, Cronbach, ANOVA, Kaplan-Meier…" aria-label="Buscar técnica estadística" autocomplete="off">
+        <button type="button" class="clear-btn" id="techClear" aria-label="Limpiar búsqueda" hidden>&times;</button>
+      </div>
+
+      <div class="filters filters-sm" id="techFilters" role="tablist" aria-label="Filtrar técnicas"></div>
+
+      <div class="tech-grid" id="techGrid" aria-live="polite"></div>
+      <p class="tech-empty" id="techEmpty" hidden>
+        No encontramos esa técnica en el listado, pero es muy probable que también la realicemos.
+        <a href="https://wa.me/573058605477?text=Hola%2C%20necesito%20una%20t%C3%A9cnica%20espec%C3%ADfica%3A%20" target="_blank" rel="noopener">Consúltanos por WhatsApp →</a>
+      </p>
+      <p class="tech-count mono" id="techCount"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ASISTENTE ================= -->
+<section id="asistente" class="section section-alt">
+  <div class="container">
+    <header class="section-head reveal">
+      <span class="kicker">Herramienta gratuita</span>
+      <h2>¿Qué prueba estadística necesito?</h2>
+      <p>Responde tres preguntas sobre tu investigación y te sugerimos la prueba adecuada. Sin registro y sin costo.</p>
+    </header>
+
+    <div class="wizard reveal" id="wizard">
+      <div class="wizard-progress" aria-hidden="true"><span id="wizardBar"></span></div>
+      <div class="wizard-body" id="wizardBody"></div>
+      <div class="wizard-foot">
+        <button type="button" class="btn btn-quiet" id="wizardBack" hidden>← Atrás</button>
+        <span class="wizard-step mono" id="wizardStep">Paso 1 de 3</span>
+        <button type="button" class="btn btn-quiet" id="wizardReset" hidden>Reiniciar</button>
+      </div>
+    </div>
+    <p class="disclaimer reveal">Esta sugerencia es orientativa. La prueba definitiva depende del diseño, la distribución de tus datos y los supuestos que se cumplan.</p>
+  </div>
+</section>
+
+<!-- ================= PROCESO ================= -->
+<section id="proceso" class="section">
+  <div class="container">
+    <header class="section-head reveal">
+      <span class="kicker">Cómo trabajamos</span>
+      <h2>Un proceso claro, de la base de datos a la sustentación</h2>
+    </header>
+
+    <ol class="timeline">
+      <li class="reveal">
+        <span class="tl-num">01</span>
+        <h3>Diagnóstico gratuito</h3>
+        <p>Nos envías tu base de datos, tus objetivos e hipótesis. Revisamos la viabilidad y el alcance del análisis sin ningún costo.</p>
+      </li>
+      <li class="reveal">
+        <span class="tl-num">02</span>
+        <h3>Propuesta y acuerdo</h3>
+        <p>Recibes el listado de análisis a realizar, el tiempo de entrega y el valor. El tiempo mínimo para evaluar viabilidad es de 5 días.</p>
+      </li>
+      <li class="reveal">
+        <span class="tl-num">03</span>
+        <h3>Procesamiento y análisis</h3>
+        <p>Depuramos los datos, corremos las pruebas, verificamos supuestos y construimos tablas y gráficos con formato académico.</p>
+      </li>
+      <li class="reveal">
+        <span class="tl-num">04</span>
+        <h3>Entrega e interpretación</h3>
+        <p>Entregamos resultados, sintaxis y la interpretación escrita, más una sesión para que puedas defender cada resultado con seguridad.</p>
+      </li>
+    </ol>
+
+    <div class="areas reveal">
+      <h3 class="areas-title">Áreas que acompañamos</h3>
+      <div class="area-chips">
+        <span>Salud y medicina</span><span>Enfermería</span><span>Psicología</span><span>Ciencias sociales</span>
+        <span>Educación</span><span>Economía y finanzas</span><span>Administración</span><span>Ingeniería</span>
+        <span>Agronomía</span><span>Marketing</span><span>Deportes</span><span>Ciencias ambientales</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIOS ================= -->
+<section class="section section-alt" id="testimonios">
+  <div class="container">
+    <header class="section-head reveal">
+      <span class="kicker">Casos de trabajo</span>
+      <h2>Así se ve un proyecto terminado</h2>
+      <p>Ejemplos del tipo de trabajos que acompañamos y de lo que recibe cada investigador al final del proceso.</p>
+    </header>
+
+    <div class="testis reveal">
+      <div class="testi-viewport">
+        <div class="testi-track" id="testiTrack"></div>
+      </div>
+      <div class="testi-controls">
+        <button type="button" class="icon-btn" id="testiPrev" aria-label="Testimonio anterior">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+        </button>
+        <div class="testi-dots" id="testiDots"></div>
+        <button type="button" class="icon-btn" id="testiNext" aria-label="Testimonio siguiente">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section id="contacto" class="section">
+  <div class="container">
+    <header class="section-head reveal">
+      <span class="kicker">Contacto</span>
+      <h2>Cuéntanos qué necesitas y te cotizamos hoy</h2>
+      <p>Completa el formulario y se abrirá WhatsApp con tu solicitud lista para enviar. También puedes escribirnos directamente.</p>
+    </header>
+
+    <div class="contact-grid">
+      <form class="quote-form reveal" id="quoteForm" name="cotizacion" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="cotizacion">
+        <p class="hp"><label>No llenar: <input name="bot-field"></label></p>
+
+        <div class="field">
+          <label for="qName">Nombre</label>
+          <input id="qName" name="nombre" type="text" required placeholder="Tu nombre completo">
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="qType">Tipo de servicio</label>
+            <select id="qType" name="servicio">
+              <option>Análisis estadístico de tesis</option>
+              <option>Artículo científico</option>
+              <option>Procesamiento de base de datos</option>
+              <option>Clases / capacitación</option>
+              <option>Data Science / Machine Learning</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="qSoft">Software</label>
+            <select id="qSoft" name="software">
+              <option>Indiferente / recomiéndenme</option>
+              <option>SPSS</option><option>R / R Studio</option><option>Python</option>
+              <option>Stata</option><option>Excel</option><option>Epi Info</option>
+              <option>JASP</option><option>Jamovi</option><option>Minitab</option>
+              <option>AMOS</option><option>Gretl</option><option>Statgraphics</option><option>Power BI</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="qArea">Área de estudio</label>
+            <input id="qArea" name="area" type="text" placeholder="Ej: enfermería, economía…">
+          </div>
+          <div class="field">
+            <label for="qDeadline">Fecha de entrega</label>
+            <input id="qDeadline" name="fecha" type="date">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="qMsg">Describe tu proyecto</label>
+          <textarea id="qMsg" name="mensaje" rows="4" placeholder="Objetivos, hipótesis, número de encuestas o registros, variables principales…"></textarea>
+        </div>
+
+        <button class="btn btn-wa btn-block" type="submit">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2h.01c5.43 0 9.83-4.4 9.83-9.84C21.88 6.4 17.47 2 12.04 2zm0 17.94h-.01a8.1 8.1 0 0 1-4.14-1.14l-.3-.18-3.07.8.82-3-.2-.31a8.1 8.1 0 0 1-1.24-4.32c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.86 5.8 2.41a8.15 8.15 0 0 1 2.4 5.8c0 4.52-3.68 8.24-8.26 8.24zm4.5-6.14c-.24-.12-1.46-.72-1.68-.8-.23-.09-.39-.13-.56.12s-.64.8-.79.97c-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.99-1.22-.73-.66-1.23-1.46-1.37-1.7-.15-.25-.02-.38.1-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.17 1.71 2.62 4.15 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.15-1.17-.06-.11-.22-.17-.46-.29z"/></svg>
+          Enviar por WhatsApp
+        </button>
+        <p class="form-note">Tus datos se usan únicamente para responder tu solicitud.</p>
+      </form>
+
+      <aside class="contact-side reveal">
+        <a class="contact-item" href="https://wa.me/573058605477" target="_blank" rel="noopener">
+          <span class="ci-ico wa"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2h.01c5.43 0 9.83-4.4 9.83-9.84C21.88 6.4 17.47 2 12.04 2zm4.5 11.8c-.24-.12-1.46-.72-1.68-.8-.23-.09-.39-.13-.56.12s-.64.8-.79.97c-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.99-1.22-.73-.66-1.23-1.46-1.37-1.7-.15-.25-.02-.38.1-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.17 1.71 2.62 4.15 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.15-1.17-.06-.11-.22-.17-.46-.29z"/></svg></span>
+          <span><b>WhatsApp / Celular</b><small>+57 305 860 54 77</small></span>
+        </a>
+
+        <a class="contact-item" href="mailto:asesoriaestadisticamed@gmail.com">
+          <span class="ci-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+          <span><b>Correo electrónico</b><small>asesoriaestadisticamed@gmail.com</small></span>
+        </a>
+
+        <div class="contact-item static">
+          <span class="ci-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.4 2"/></svg></span>
+          <span>
+            <b>Horarios de atención</b>
+            <small>Lunes a viernes: 8:00 a.m. – 8:00 p.m.</small>
+            <small>Sábados: 10:00 a.m. – 8:00 p.m.</small>
+            <small>Domingos: 12:00 m. – 8:00 p.m.</small>
+          </span>
+        </div>
+
+        <figure class="side-figure">
+          <img src="/assets/img/analitica.jpg" alt="Gráficos estadísticos: histograma, diagrama de caja, curva normal y diagrama de dispersión" loading="lazy" width="1280" height="437">
+          <figcaption>Tablas, gráficos y modelos listos para tu documento final.</figcaption>
+        </figure>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" class="section section-alt">
+  <div class="container narrow">
+    <header class="section-head reveal">
+      <span class="kicker">Preguntas frecuentes</span>
+      <h2>Resolvemos tus dudas antes de empezar</h2>
+    </header>
+
+    <div class="accordion" id="faqList"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30" fill="none">
+            <rect x="2" y="18" width="5" height="11" rx="1.5" fill="currentColor" opacity=".55"/>
+            <rect x="10" y="12" width="5" height="17" rx="1.5" fill="currentColor" opacity=".8"/>
+            <rect x="18" y="6" width="5" height="23" rx="1.5" fill="currentColor"/>
+            <path d="M3 12 L12 7 L20 9 L29 3" stroke="var(--accent-2)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="29" cy="3" r="2.6" fill="var(--accent-2)"/>
+          </svg>
+        </span>
+        <span class="brand-text"><strong>Asesoría Estadística</strong><small>Análisis · Tesis · Clases</small></span>
+      </a>
+      <p class="foot-about">Asesoría, análisis y clases de estadística para investigaciones, tesis y artículos científicos. Servicio virtual para Latinoamérica y España.</p>
+      <div class="socials">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17" cy="7" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://wa.me/573058605477" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2c5.43 0 9.83-4.4 9.83-9.84C21.88 6.4 17.47 2 12.04 2zm4.5 11.8c-.24-.12-1.46-.72-1.68-.8-.23-.09-.39-.13-.56.12s-.64.8-.79.97c-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.99-1.22-.73-.66-1.23-1.46-1.37-1.7-.15-.25-.02-.38.1-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.17 1.71 2.62 4.15 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.15-1.17-.06-.11-.22-.17-.46-.29z"/></svg></a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Servicios</h4>
+      <ul>
+        <li><a href="#servicios">Análisis estadístico</a></li>
+        <li><a href="#servicios">Bioestadística</a></li>
+        <li><a href="#servicios">Econometría</a></li>
+        <li><a href="#servicios">Data Science</a></li>
+        <li><a href="#servicios">Clases y capacitación</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Recursos</h4>
+      <ul>
+        <li><a href="#tecnicas">Catálogo de técnicas</a></li>
+        <li><a href="#asistente">¿Qué prueba necesito?</a></li>
+        <li><a href="#proceso">Nuestro proceso</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="https://wa.me/573058605477" target="_blank" rel="noopener">+57 305 860 54 77</a></li>
+        <li><a href="mailto:asesoriaestadisticamed@gmail.com">asesoriaestadisticamed@gmail.com</a></li>
+        <li>Lun–Vie 8 a.m. – 8 p.m.</li>
+        <li>Sáb 10 a.m. – 8 p.m. · Dom 12 m. – 8 p.m.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container foot-bottom">
+    <p>&copy; <span id="year">2026</span> Asesoría Estadística. Todos los derechos reservados.</p>
+    <p class="mono">SPSS · R · Python · Stata · Excel · Epi Info · JASP · Jamovi · Minitab · AMOS · Gretl · Power BI</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/573058605477?text=Hola%2C%20necesito%20asesor%C3%ADa%20estad%C3%ADstica." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.8 9.8 0 0 0 4.68 1.2h.01c5.43 0 9.83-4.4 9.83-9.84C21.88 6.4 17.47 2 12.04 2zm0 17.94h-.01a8.1 8.1 0 0 1-4.14-1.14l-.3-.18-3.07.8.82-3-.2-.31a8.1 8.1 0 0 1-1.24-4.32c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.86 5.8 2.41a8.15 8.15 0 0 1 2.4 5.8c0 4.52-3.68 8.24-8.26 8.24zm4.5-6.14c-.24-.12-1.46-.72-1.68-.8-.23-.09-.39-.13-.56.12s-.64.8-.79.97c-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.99-1.22-.73-.66-1.23-1.46-1.37-1.7-.15-.25-.02-.38.1-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.17 1.71 2.62 4.15 3.67.58.25 1.03.4 1.39.51.58.19 1.11.16 1.53.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.15-1.17-.06-.11-.22-.17-.46-.29z"/></svg>
+  <span class="wa-float-label">Escríbenos</span>
+</a>
+
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
