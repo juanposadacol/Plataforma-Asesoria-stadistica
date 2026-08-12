@@ -987,6 +987,8 @@
     }
   });
 
-  // Vuelve a observar elementos añadidos dinámicamente
+  // Vuelve a observar elementos añadidos dinámicamente y repasa por si el
+  // cambio de altura al cargar las fuentes dejó algún bloque sin mostrar.
   setTimeout(observeReveals, 400);
+  window.addEventListener('load', sweepReveals);
 })();
