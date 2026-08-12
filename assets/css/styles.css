@@ -632,7 +632,9 @@ input[type="range"]::-moz-range-thumb {
 
 .disclaimer { font-size: .8rem; color: var(--text-dim); margin-top: 1rem; max-width: 700px; }
 
-/* ---------- Reveal ---------- */
-.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s cubic-bezier(.2,.7,.3,1), transform .7s cubic-bezier(.2,.7,.3,1); }
-.reveal.is-visible { opacity: 1; transform: none; }
-@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } }
+/* ---------- Reveal ----------
+   Solo se oculta si hay JS para volver a mostrarlo: sin JS el contenido
+   se ve completo en lugar de dejar huecos en blanco. */
+.js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s cubic-bezier(.2,.7,.3,1), transform .7s cubic-bezier(.2,.7,.3,1); }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; } }

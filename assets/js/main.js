@@ -35,7 +35,45 @@
   });
 
   /* ---------------------------------------------------------
-     2. Header: sticky, menú móvil, scrollspy, progreso
+     2. Reveal al hacer scroll
+  --------------------------------------------------------- */
+  // threshold 0: basta con que asome un píxel. Un umbral por porcentaje dejaría
+  // ocultos para siempre los bloques más altos que la pantalla (el explorador de
+  // técnicas en un celular, por ejemplo), que nunca llegan a ese porcentaje.
+  const show = (el, delay) => {
+    if (delay) el.style.transitionDelay = delay + 'ms';
+    el.classList.add('is-visible');
+  };
+
+  let revealObserver = null;
+  if ('IntersectionObserver' in window) {
+    revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((en, i) => {
+        if (en.isIntersecting) {
+          show(en.target, Math.min(i * 60, 240));
+          revealObserver.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0, rootMargin: '0px 0px -80px 0px' });
+  }
+
+  const observeReveals = () => {
+    const pending = $$('.reveal:not(.is-visible)');
+    if (!revealObserver) { pending.forEach(el => show(el)); return; }
+    pending.forEach(el => revealObserver.observe(el));
+  };
+  observeReveals();
+
+  // Red de seguridad: si algo quedó oculto pero ya pasó por pantalla, se muestra.
+  const sweepReveals = () => {
+    $$('.reveal:not(.is-visible)').forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) show(el);
+    });
+  };
+
+  /* ---------------------------------------------------------
+     3. Header: sticky, menú móvil, scrollspy, progreso
   --------------------------------------------------------- */
   const header = $('#siteHeader');
   const nav    = $('#primaryNav');
@@ -69,24 +107,12 @@
       if (s.getBoundingClientRect().top <= 120) current = s;
     }
     navLinks.forEach(a => a.classList.toggle('is-active', current && a.getAttribute('href') === '#' + current.id));
+
+    sweepReveals();
   };
   window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', sweepReveals, { passive: true });
   onScroll();
-
-  /* ---------------------------------------------------------
-     3. Reveal al hacer scroll
-  --------------------------------------------------------- */
-  const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach((en, i) => {
-      if (en.isIntersecting) {
-        en.target.style.transitionDelay = Math.min(i * 60, 240) + 'ms';
-        en.target.classList.add('is-visible');
-        revealObserver.unobserve(en.target);
-      }
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
-  const observeReveals = () => $$('.reveal:not(.is-visible)').forEach(el => revealObserver.observe(el));
-  observeReveals();
 
   /* ---------------------------------------------------------
      4. Contadores animados
